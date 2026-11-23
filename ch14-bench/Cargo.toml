@@ -1,0 +1,9 @@
+[package]
+name = "ch14-bench"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ch04-http = { path = "../ch04-http" }
+ch08-webserver = { path = "../ch08-webserver" }
+ch11-pool = { path = "../ch11-pool" }

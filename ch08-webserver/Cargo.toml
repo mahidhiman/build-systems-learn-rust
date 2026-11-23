@@ -1,0 +1,7 @@
+[package]
+name = "ch08-webserver"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ch04-http = { path = "../ch04-http" }

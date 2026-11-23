@@ -1,0 +1,7 @@
+[package]
+name = "ch11-pool"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ch08-webserver = { path = "../ch08-webserver" }

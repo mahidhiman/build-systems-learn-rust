@@ -1,0 +1,6 @@
+[workspace]
+resolver = "3"
+members = ["ch*", "crabgate", "crabkv", "solutions"]
+
+[profile.release]
+debug = false
