@@ -1,6 +1,6 @@
-# Build Systems, Learn Rust — companion code
+# Build It in Rust — companion code
 
-Runnable code for the book **Build Systems, Learn Rust: Learn Rust by Building a Web Server, a Cache, and a Thread Pool** by Manish Dhiman.
+Runnable code for the book **Build It in Rust: Systems Programming for Beginners, from “Hello” to a Load Balancer and Key-Value Store** by Manish Dhiman.
 
 Every program in the book lives here, one folder per chapter. The whole repo is a single Cargo workspace.
 
@@ -26,16 +26,18 @@ Tested with Rust 1.99.1. Newer stable versions work too.
 | 4 | Shapes of Data | `ch04-http/` |
 | 5 | Shared Skills | `ch05-kv/` |
 | 6 | Files and Bytes | `ch06-files/` |
-| 7 | Knock Knock | `ch07-echo/` |
+| 7 | Knock, Knock | `ch07-echo/` |
 | 8 | Your First Web Server | `ch08-webserver/` |
 | 9 | Threads | `ch09-threads/` |
 | 10 | Sharing Safely | `ch10-sharing/` |
 | 11 | The Thread Pool | `ch11-pool/` |
 | 12 | Where Bytes Live | `ch12-memory/` |
 | 13 | The Forgetful Cache | `ch13-cache/` |
-| 14 | Measure | `ch14-bench/` |
+| 14 | Measure, Do Not Guess | `ch14-bench/` |
 | 15 | One Thread, Many Guests | `ch15-eventloop/` |
-| 16–18 | CrabGate and the capstone | `crabgate/`, `crabkv/` |
+| 16 | Crabgate, Part 1: The Front Door | `crabgate/` |
+| 17 | Crabgate, Part 2: The Traffic Director | `crabgate/` |
+| 18 | Capstone: Design Your Own System | `crabkv/` |
 | — | Solutions to the challenges | `solutions/` |
 
 Package names match the folder names, so `cargo run -p <folder>` runs a chapter.
